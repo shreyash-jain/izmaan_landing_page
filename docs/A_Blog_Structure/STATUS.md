@@ -10,13 +10,13 @@ say *how*; this says *where we are*.
 > - **Before you leave:** update statuses, record blockers, list the next actions, and
 >   commit your branch.
 
-*Last updated: 2026-08-25.*
+*Last updated: 2026-10-13.*
 
 ---
 
 ## Published posts
 
-Nine Markdown posts in `content/blog/`:
+Eleven Markdown posts in `content/blog/`:
 
 | Slug | Notes |
 |---|---|
@@ -28,7 +28,9 @@ Nine Markdown posts in `content/blog/`:
 | `self-catering-vs-all-inclusive-mozambique` | From the plan — 7 Aug 2026 |
 | `turtle-nesting-season-pomene` | From the plan — 17 Aug 2026 |
 | `family-holiday-mozambique-pomene` | From the plan — 17 Aug 2026 |
-| `komatipoort-border-crossing-mozambique` | From the plan — 25 Aug 2026. **In review, PR #14** |
+| `komatipoort-border-crossing-mozambique` | From the plan — 25 Aug 2026. Merged as PR #15 |
+| `pomene-mozambique-hidden-paradise` | Manager brief — live 7 Oct 2026 (PR #17) |
+| `7-reasons-visit-pomene-mozambique-2026` | Seasonal listicle — live 13 Oct 2026 (PR #18) |
 
 There is no registry to keep in sync — the folder *is* the registry. But
 `lib/posts-registry.generated.ts` must be regenerated (it happens inside `npm run build`)
@@ -40,7 +42,9 @@ and committed whenever a post is added.
 |---|---|---|---|
 | Komatipoort border crossing | `blog/komatipoort-border-crossing-mozambique` | **PR #14 open, not merged** | Client review, then merge on the manager's word |
 | Family / whole-lodge stays | `blog/family-whole-lodge-stays` | Merged as PR #13 | — |
-| Pomene hidden paradise (`pomene-mozambique-hidden-paradise`) | none yet — post + 3 images sit in local commit `6f47180` on `blog/komatipoort-border-crossing-mozambique` (with 4 other new posts from another session) | Written 2026-10-05; client reviewing via private artifact `https://claude.ai/artifact/CHuwwkAvMbyx33UvnLHRYs`. **Not sent: Phase 5 Tier 2 on 2026-10-06** (see the 6 Oct security note) | Only on the manager's word: fresh branch off `main` per post, PR, then `preview` |
+| 7 reasons to visit Pomene 2026–27 (`7-reasons-visit-pomene-mozambique-2026`) | `blog/7-reasons-visit-pomene-mozambique-2026` | **Live 2026-10-13** via PR #18 — https://izmaanlodge.co/journal/7-reasons-visit-pomene-mozambique-2026 . Cover is an owners' lodge photo + 2 SVGs | Its "Is Pomene worth visiting?" / "What is Pomene famous for?" FAQs near-duplicate the hidden-paradise post — differentiate if both compete for the same query |
+| Pomene hidden paradise (`pomene-mozambique-hidden-paradise`) | `blog/pomene-mozambique-hidden-paradise` | **Live 2026-10-07** via PR #17 | — |
+| Beachfront lodge / wild-coast adventure / remote beach holiday | only in local commit `6f47180` on `blog/komatipoort-border-crossing-mozambique` | Drafted 2026-10-05/06 in another session; not sent | Only on the manager's word: fresh branch off `main` per post |
 | Blog docs standardisation | *(this folder)* | Uncommitted | Commit `docs/A_Blog_Structure/` + `.claude/commands/blog.md` + the `.gitignore` change that lets the command be tracked |
 
 ## The plan
