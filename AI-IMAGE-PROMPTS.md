@@ -450,3 +450,36 @@ waves. Pale blue sky with thin high cloud. No vehicles, no buildings, no people,
 Ordinary bright mid-morning daylight rather than golden hour, mild coastal haze, true-to-life
 muted colours, slightly uneven horizon. [+ realism spec] 16:9.
 ```
+
+## 10. Things to do in Pomene post (added 2026-12-02)
+
+**`public/images/blog/things-to-do-in-pomene-mozambique.jpg`** — cover, 16:9
+```
+Photograph taken from the top of a low grassy coastal dune at golden hour, looking down a
+long, empty white-sand beach at Pomene, Inhambane coast, Mozambique. Clear shallow turquoise
+water with a visible band of reef just offshore, a soft line of small breaking waves, two or
+three terns in flight low over the water. Tough dune grass and salt-bush scrub in the
+foreground. Warm low sun, pale gold sky with thin cloud. [+ shared style spec] No people, no
+boats, no buildings. Wide 16:9 framing.
+```
+
+**`public/images/blog/things-to-do-in-pomene-mozambique-estuary.jpg`** — square
+```
+Photograph of a still mangrove-lined estuary channel at Pomene, Mozambique, in soft early
+morning light. Mangrove roots tangled along the near bank reflected in glassy brown-green
+water, a white egret standing on an exposed root, dense green mangrove canopy curving away
+into the distance. An empty wooden kayak rests pulled up on the mud at the water's edge — no
+paddler. Warm golden light through the canopy, a little mist over the water. [+ shared style
+spec] No people, no text, no logos. Square framing.
+```
+
+**`public/images/blog/things-to-do-in-pomene-mozambique-ruins.jpg`** — square
+```
+Photograph of the overgrown ruins of an old colonial-era beachfront hotel on a Mozambican
+headland, morning light. Weathered, cracked concrete walls and empty window frames with
+trees and creeping vines growing through what were once rooms, a collapsed section of roof,
+rust stains down the walls. Turquoise sea visible through a gap in the structure. Dappled
+shade, warm natural light, a slightly overgrown and neglected feel rather than a tidy
+heritage site. [+ shared style spec] No people, no graffiti, no text, no logos. Square
+framing.
+```
