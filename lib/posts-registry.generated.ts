@@ -14,6 +14,13 @@ export type RegistryEntry = {
 
 export const POST_REGISTRY: RegistryEntry[] = [
   {
+    "slug": "things-to-do-in-pomene-mozambique",
+    "path": "/journal/things-to-do-in-pomene-mozambique",
+    "title": "10 Things to Do in Pomene, Mozambique: Beaches, Snorkelling, Fishing and Hidden Adventures",
+    "category": "Travel Guide",
+    "date": "2026-12-02"
+  },
+  {
     "slug": "pomene-beach-bar-mozambique",
     "path": "/journal/pomene-beach-bar-mozambique",
     "title": "Pomene Beach Bar: Why There Isn't One, and What Sunset Drinks Look Like Instead",
@@ -45,13 +52,6 @@ export const POST_REGISTRY: RegistryEntry[] = [
     "slug": "mozambique-wild-coast-adventure",
     "path": "/journal/mozambique-wild-coast-adventure",
     "title": "Mozambique's Wild Coast: An Adventure Guide to Pomene",
-    "category": "Travel Guide",
-    "date": "2026-10-05"
-  },
-  {
-    "slug": "beachfront-lodge-mozambique",
-    "path": "/journal/beachfront-lodge-mozambique",
-    "title": "Wake Up to the Ocean: What a Beachfront Lodge in Mozambique Really Means",
     "category": "Travel Guide",
     "date": "2026-10-05"
   },
