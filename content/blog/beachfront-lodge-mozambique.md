@@ -2,7 +2,7 @@
 title: "Wake Up to the Ocean: What a Beachfront Lodge in Mozambique Really Means"
 description: "Beachfront, ocean view or near the beach? What each label means when you book a beachfront lodge in Mozambique, the questions to ask first, and what waking up on the dune at Pomene is actually like."
 category: "Travel Guide"
-date: "2026-10-05"
+date: "2026-10-28"
 readingTime: "6 min read"
 cover: "/images/lodge/720380574.jpg"
 coverAlt: "Izmaan Lodge, a beachfront lodge in Mozambique, with its blue sea-facing balconies on the dune above the beach at Pomene"
