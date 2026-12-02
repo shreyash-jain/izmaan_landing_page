@@ -14,6 +14,13 @@ export type RegistryEntry = {
 
 export const POST_REGISTRY: RegistryEntry[] = [
   {
+    "slug": "pomene-beach-bar-mozambique",
+    "path": "/journal/pomene-beach-bar-mozambique",
+    "title": "Pomene Beach Bar: Why There Isn't One, and What Sunset Drinks Look Like Instead",
+    "category": "Travel Guide",
+    "date": "2026-12-02"
+  },
+  {
     "slug": "beachfront-lodge-mozambique",
     "path": "/journal/beachfront-lodge-mozambique",
     "title": "Wake Up to the Ocean: What a Beachfront Lodge in Mozambique Really Means",
