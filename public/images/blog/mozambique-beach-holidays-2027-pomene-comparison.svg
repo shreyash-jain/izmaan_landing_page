@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1320" width="1080" height="1320" role="img" aria-labelledby="t d">
+<title id="t">Pomene vs Tofo and Vilanculo for a Mozambique beach holiday</title>
+<desc id="d">Getting there: Pomene is tar then deep sand, 4x4 only; Tofo and Vilanculo are tar the whole way. Food: Pomene is self-catering, bring supplies in; the towns have restaurants, markets and shops. People on the beach: usually none at Pomene, busier in the towns especially over holidays. Activities: swim or kayak off the beach at Pomene, book a dive centre in town elsewhere. Evenings: dark and quiet at Pomene, bars and restaurants in the towns. Pomene suits you if you want quiet over convenience, a reef you can swim to, self-catering trips and no nightlife required. Choose Tofo or Vilanculo if you want restaurants nearby, a dive centre in town, an easy tar drive, or nightlife.</desc>
+<style>
+  .h{font-family:Poppins,'Segoe UI',Helvetica,Arial,sans-serif;font-weight:700;fill:#0B3A40}
+  .b{font-family:Poppins,'Segoe UI',Helvetica,Arial,sans-serif;fill:#0B3A40}
+  .w{font-family:Poppins,'Segoe UI',Helvetica,Arial,sans-serif;font-weight:700;fill:#fff}
+</style>
+<rect width="1080" height="1320" fill="#FBF7EF"/>
+<text x="70" y="110" class="h" font-size="44">Pomene vs the busier coast</text>
+<text x="70" y="158" class="b" font-size="26" opacity="0.7">Choosing between Pomene and Tofo or Vilanculo</text>
+
+<!-- column heads -->
+<rect x="330" y="200" width="340" height="80" rx="22" fill="#16B5AC"/>
+<text x="500" y="252" class="w" font-size="30" text-anchor="middle">Pomene</text>
+<rect x="690" y="200" width="340" height="80" rx="22" fill="#55646A"/>
+<text x="860" y="248" class="w" font-size="26" text-anchor="middle">Tofo &amp; Vilanculo</text>
+
+<!-- rows -->
+<g>
+  <rect x="50" y="300" width="980" height="90" rx="16" fill="#fff"/>
+  <rect x="50" y="400" width="980" height="90" rx="16" fill="#F3EEE3"/>
+  <rect x="50" y="500" width="980" height="90" rx="16" fill="#fff"/>
+  <rect x="50" y="600" width="980" height="90" rx="16" fill="#F3EEE3"/>
+  <rect x="50" y="700" width="980" height="90" rx="16" fill="#fff"/>
+</g>
+<g class="h" font-size="26">
+  <text x="80" y="352">Getting there</text>
+  <text x="80" y="452">Food</text>
+  <text x="80" y="552">People on the beach</text>
+  <text x="80" y="652">Activities</text>
+  <text x="80" y="752">Evenings</text>
+</g>
+<g class="b" font-size="23" text-anchor="middle">
+  <text x="500" y="340">Tar, then deep sand</text><text x="500" y="368">— 4&#215;4 only</text>
+  <text x="860" y="352">Tar the whole way</text>
+
+  <text x="500" y="452">Self-catering; bring</text><text x="860" y="440">Restaurants, markets,</text>
+  <text x="860" y="465">shops</text>
+
+  <text x="500" y="552">Usually none</text>
+  <text x="860" y="540">Busier, especially</text><text x="860" y="565">over holidays</text>
+
+  <text x="500" y="640">Swim or kayak off</text><text x="500" y="665">the beach</text>
+  <text x="860" y="640">Book a dive centre</text><text x="860" y="665">in town</text>
+
+  <text x="500" y="752">Dark, quiet, early nights</text>
+  <text x="860" y="740">Bars, restaurants,</text><text x="860" y="765">nightlife</text>
+</g>
+
+<!-- who it suits -->
+<rect x="50" y="820" width="475" height="400" rx="28" fill="#EAF6F5"/>
+<rect x="50" y="820" width="475" height="90" rx="28" fill="#16B5AC"/><rect x="50" y="876" width="475" height="34" fill="#16B5AC"/>
+<text x="85" y="876" class="w" font-size="27">Pomene suits you if</text>
+<g class="b" font-size="25">
+  <circle cx="98" cy="960" r="16" fill="#16B5AC"/><path d="M90 960 l6 6 l11 -12" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/><text x="130" y="970">Quiet over convenience</text>
+  <circle cx="98" cy="1025" r="16" fill="#16B5AC"/><path d="M90 1025 l6 6 l11 -12" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/><text x="130" y="1035">A reef you can swim to</text>
+  <circle cx="98" cy="1090" r="16" fill="#16B5AC"/><path d="M90 1090 l6 6 l11 -12" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/><text x="130" y="1100">Self-catering trips</text>
+  <circle cx="98" cy="1155" r="16" fill="#16B5AC"/><path d="M90 1155 l6 6 l11 -12" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/><text x="130" y="1165">No nightlife required</text>
+</g>
+
+<rect x="555" y="820" width="475" height="400" rx="28" fill="#FFEDE7"/>
+<rect x="555" y="820" width="475" height="90" rx="28" fill="#FF7A59"/><rect x="555" y="876" width="475" height="34" fill="#FF7A59"/>
+<text x="590" y="876" class="w" font-size="27">Choose the towns if you want</text>
+<g class="b" font-size="25">
+  <circle cx="603" cy="960" r="16" fill="#FF7A59"/><path d="M596 953 l14 14 M610 953 l-14 14" stroke="#fff" stroke-width="4" stroke-linecap="round"/><text x="635" y="970">Restaurants nearby</text>
+  <circle cx="603" cy="1025" r="16" fill="#FF7A59"/><path d="M596 1018 l14 14 M610 1018 l-14 14" stroke="#fff" stroke-width="4" stroke-linecap="round"/><text x="635" y="1035">A dive centre in town</text>
+  <circle cx="603" cy="1090" r="16" fill="#FF7A59"/><path d="M596 1083 l14 14 M610 1083 l-14 14" stroke="#fff" stroke-width="4" stroke-linecap="round"/><text x="635" y="1100">An easy tar drive</text>
+  <circle cx="603" cy="1155" r="16" fill="#FF7A59"/><path d="M596 1148 l14 14 M610 1148 l-14 14" stroke="#fff" stroke-width="4" stroke-linecap="round"/><text x="635" y="1165">Nightlife</text>
+</g>
+
+<text x="540" y="1290" class="h" font-size="20" text-anchor="middle" opacity="0.6">izmaanlodge.co</text>
+</svg>

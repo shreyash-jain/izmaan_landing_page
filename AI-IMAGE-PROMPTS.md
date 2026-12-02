@@ -540,3 +540,31 @@ shade, warm natural light, a slightly overgrown and neglected feel rather than a
 heritage site. [+ shared style spec] No people, no graffiti, no text, no logos. Square
 framing.
 ```
+
+## 12. Mozambique beach holidays 2027 post (added 2026-12-02)
+
+> The comparison table in this post is a hand-built SVG infographic
+> (`-comparison.svg`), not generated — it carries category labels, so it follows the
+> 2026-10-05 rule. The two generated slots below are the cover and one in-body scene;
+> both use the shared coastal style spec from §1, not the realism/road variant, since
+> this post is about the beach-holiday destination, not logistics.
+
+**`public/images/blog/mozambique-beach-holidays-2027-pomene.jpg`** — cover, 16:9
+```
+Photograph taken from the waterline looking along a long, completely empty white-sand
+beach on the southern Mozambique coast at golden hour. A single traditional wooden dhow
+with a triangular sail glides across calm turquoise water some distance offshore. Low
+dune scrub fringes the top of the beach in the background, the sand catching warm
+late-afternoon light, a gentle line of small breaking waves near the camera. [+ shared
+style spec] No people, no buildings, no other boats, no text, no logos. Wide 16:9
+framing.
+```
+
+**`public/images/blog/mozambique-beach-holidays-2027-pomene-selfcatering.jpg`** — square
+```
+A simple woven beach mat laid on white sand with a soft-sided cool box, two low folding
+chairs and a canvas sunshade casting dappled shade, a flask and a couple of enamel mugs
+set beside the mat, mid-morning. Calm turquoise sea and empty beach visible just beyond,
+softly out of focus. Relaxed, unstyled, family-holiday feel — no building or lodge
+visible. [+ shared style spec] No people, no text, no logos. Square framing.
+```
