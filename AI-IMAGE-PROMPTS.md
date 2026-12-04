@@ -450,3 +450,36 @@ waves. Pale blue sky with thin high cloud. No vehicles, no buildings, no people,
 Ordinary bright mid-morning daylight rather than golden hour, mild coastal haze, true-to-life
 muted colours, slightly uneven horizon. [+ realism spec] 16:9.
 ```
+
+## 10. Pomene beach bar post (added 2026-12-02)
+
+> This post's whole point is that Pomene has **no bar** — so none of the three images may
+> show a bar counter, built structure, or anything resembling the lodge itself (that's
+> still the owners' real-photo rule). Uses the section 1 coastal style spec. Scenery and a
+> cooler box only.
+
+**`public/images/blog/pomene-beach-bar-mozambique.jpg`** — cover, 16:9
+```
+Wide photograph taken from low on a sand dune on the southern Mozambique coast at sunset,
+looking along an empty white-sand beach toward the Indian Ocean. A simple woven cooler
+bag and two glasses with ice sit on a woven mat in the foreground, no table, no structure,
+no furniture. Warm coral and gold sky reflected on wet sand at the tideline, soft dune
+grass silhouettes at the frame edges. No people, no buildings, no bar, no umbrellas, no
+text, no logos. [+ shared style spec] 16:9.
+```
+
+**`public/images/blog/pomene-beach-bar-mozambique-sunset.jpg`** — square
+```
+Close, low-angle photograph of two glasses of a cold drink with ice and a slice of lime,
+set directly on pale dune sand at golden hour, soft out-of-focus turquoise sea and empty
+beach behind. No table, no bar counter, no hands, no people, no logos, no text on the
+glasses. [+ shared style spec] Square framing.
+```
+
+**`public/images/blog/pomene-beach-bar-mozambique-coolerbox.jpg`** — square
+```
+Photograph of an open insulated cooler box packed with ice and drink bottles (no visible
+brand labels or text), sitting in the back of a 4x4 loaded for a coastal trip, soft dune
+and turquoise sea visible out of focus in the background, bright midday light. No people,
+no faces, no number plates, no logos. [+ shared style spec] Square framing.
+```
