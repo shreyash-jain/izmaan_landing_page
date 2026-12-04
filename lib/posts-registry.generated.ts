@@ -16,9 +16,9 @@ export const POST_REGISTRY: RegistryEntry[] = [
   {
     "slug": "pomene-beach-bar-mozambique",
     "path": "/journal/pomene-beach-bar-mozambique",
-    "title": "Pomene Beach Bar: Why There Isn't One, and What Sunset Drinks Look Like Instead",
+    "title": "Pomene Beach Bar: Turtle Pub at Izmaan Lodge, Mozambique",
     "category": "Travel Guide",
-    "date": "2026-12-02"
+    "date": "2026-12-04"
   },
   {
     "slug": "beachfront-lodge-mozambique",
