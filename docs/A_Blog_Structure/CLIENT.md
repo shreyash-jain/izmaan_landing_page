@@ -94,15 +94,20 @@ the tide, the kit you actually need.
 — supersede it and say so.*
 
 - **2026-12-04 — Izmaan Lodge now has an on-site bar: the Turtle Pub.** Confirmed by the
-  manager while drafting a "Pomene beach bar" post. It sits on the dune at the lodge,
-  serves drinks with an ocean view, and is **open to non-residents** (visitors staying
-  elsewhere in Pomene), not just lodge guests. The drinks list is unconfirmed/variable
-  with the supply run, so posts say "ask when you book" rather than naming a menu.
-  **Supersedes the "no bars/no bar" claims in `remote-beach-holiday-mozambique.md` and
-  `pomene-mozambique-hidden-paradise.md`**, both published before the Turtle Pub existed
-  or was known about — those posts and the live site still say Pomene has no bar as of
-  this writing and should be corrected in a follow-up pass. Self-catering is still the
-  core identity; the Turtle Pub covers evening drinks only, not meals.
+  manager while drafting a "Pomene beach bar" post, who also supplied three real photos
+  of it (now `public/images/lodge/turtle-pub-bar.jpg`, `-beach-access.jpg`, `-deck.jpg` —
+  never regenerate these, same real-photo rule as the rest of `public/images/lodge/`).
+  **It sits right at the beach, about 10 m from the sand — much closer than the
+  accommodation units, which stay on the dune about 100 m back.** Don't conflate the two
+  distances. It serves drinks with an ocean view and is **open to non-residents**
+  (visitors staying elsewhere in Pomene), not just lodge guests. The drinks list is
+  unconfirmed/variable with the supply run, so posts say "ask when you book" rather than
+  naming a menu. **Supersedes the "no bars/no bar" claims in
+  `remote-beach-holiday-mozambique.md` and `pomene-mozambique-hidden-paradise.md`**, both
+  published before the Turtle Pub existed or was known about — those posts and the live
+  site still say Pomene has no bar as of this writing and should be corrected in a
+  follow-up pass. Self-catering is still the core identity; the Turtle Pub covers evening
+  drinks only, not meals.
 - **2026-08-25 — Generated images must look like photographs, not brochures.** The first
   pass for the Komatipoort post came back golden-hour, saturated and glossy; the manager
   asked for "more realistic images". What fixed it was prompting for the *flaws* — patched

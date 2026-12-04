@@ -35,7 +35,7 @@ Nine Markdown posts in `content/blog/`:
 | `turtle-nesting-season-pomene` | From the plan — 17 Aug 2026 |
 | `family-holiday-mozambique-pomene` | From the plan — 17 Aug 2026 |
 | `komatipoort-border-crossing-mozambique` | From the plan — 25 Aug 2026. **In review, PR #14** |
-| `pomene-beach-bar-mozambique` | Manager brief, 2 Dec 2026. Reframed on a factual check (lodge/Pomene had no confirmed bar at draft time); updated 4 Dec once the manager confirmed Izmaan Lodge's new on-site bar, the **Turtle Pub**, open to non-residents too. **PR #22 open, not merged, on `preview`** |
+| `pomene-beach-bar-mozambique` | Manager brief, 2 Dec 2026. Reframed on a factual check (lodge/Pomene had no confirmed bar at draft time); updated 4 Dec once the manager confirmed Izmaan Lodge's new on-site bar, the **Turtle Pub** (10 m from the sand, open to non-residents too), and supplied 3 real photos of it (now in `public/images/lodge/`, replacing the AI-generated set). **PR #22 open, not merged, on `preview`** |
 
 There is no registry to keep in sync — the folder *is* the registry. But
 `lib/posts-registry.generated.ts` must be regenerated (it happens inside `npm run build`)
