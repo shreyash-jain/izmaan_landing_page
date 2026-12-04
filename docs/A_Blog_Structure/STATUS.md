@@ -10,7 +10,13 @@ say *how*; this says *where we are*.
 > - **Before you leave:** update statuses, record blockers, list the next actions, and
 >   commit your branch.
 
-*Last updated: 2026-08-25.*
+*Last updated: 2026-12-04.*
+
+> Note (2026-12-04): this file is behind the repo's actual history — several posts and
+> PRs merged into `main` since 25 Aug aren't reflected in the tables below (a separate
+> session's local edits to this file never made it into a commit on `main`). Treat the
+> tables as incomplete, not as "nothing else happened"; `git log main` and `content/blog/`
+> are the ground truth until someone reconciles this file properly.
 
 ---
 
@@ -29,6 +35,7 @@ Nine Markdown posts in `content/blog/`:
 | `turtle-nesting-season-pomene` | From the plan — 17 Aug 2026 |
 | `family-holiday-mozambique-pomene` | From the plan — 17 Aug 2026 |
 | `komatipoort-border-crossing-mozambique` | From the plan — 25 Aug 2026. **In review, PR #14** |
+| `pomene-beach-bar-mozambique` | Manager brief, 2 Dec 2026. Reframed on a factual check (lodge/Pomene had no confirmed bar at draft time); updated 4 Dec once the manager confirmed Izmaan Lodge's new on-site bar, the **Turtle Pub**, open to non-residents too. **PR #22 open, not merged, on `preview`** |
 
 There is no registry to keep in sync — the folder *is* the registry. But
 `lib/posts-registry.generated.ts` must be regenerated (it happens inside `npm run build`)
@@ -73,6 +80,11 @@ Two things to know for future safety checks, because both cost time on 25 Aug:
 
 ## Open items
 
+- **Older posts and the live site still say Pomene/Izmaan has no bar.** `remote-beach-holiday-mozambique.md`
+  and `pomene-mozambique-hidden-paradise.md` both state there are no bars, and `izmaanlodge.co`
+  doesn't list one. The manager has since confirmed a real on-site bar, the **Turtle Pub**
+  (see `CLIENT.md`, 2026-12-04). Those two posts and the site copy need a correction pass —
+  not done in this PR, which only covers the new `pomene-beach-bar-mozambique` post.
 - **Brand name is split three ways** — Izmaan / Iz-Ma-An / "Izmaan Madelaine" on Google.
   Needs standardising with the client.
 - **No transfer partner exists** for the Vilankulo/Inhambane → Pomene route. Two leads
