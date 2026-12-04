@@ -451,12 +451,15 @@ Ordinary bright mid-morning daylight rather than golden hour, mild coastal haze,
 muted colours, slightly uneven horizon. [+ realism spec] 16:9.
 ```
 
-## 10. Pomene beach bar post (added 2026-12-02)
+## 10. Pomene beach bar post (added 2026-12-02, superseded 2026-12-04)
 
-> This post's whole point is that Pomene has **no bar** — so none of the three images may
-> show a bar counter, built structure, or anything resembling the lodge itself (that's
-> still the owners' real-photo rule). Uses the section 1 coastal style spec. Scenery and a
-> cooler box only.
+> **Superseded.** The post originally argued Pomene has no bar at all, so these three
+> prompts were deliberately scenery-only (no bar counter, no structure). The manager then
+> confirmed Izmaan Lodge has a real on-site bar, the Turtle Pub, and supplied three actual
+> photos of it (`public/images/lodge/turtle-pub-bar.jpg`, `-beach-access.jpg`, `-deck.jpg`
+> — real property photos, never regenerate these). The post now uses those instead of the
+> three AI images below, which have been deleted from `public/images/blog/`. Left here only
+> as a record of the earlier framing.
 
 **`public/images/blog/pomene-beach-bar-mozambique.jpg`** — cover, 16:9
 ```
