@@ -21,6 +21,13 @@ export const POST_REGISTRY: RegistryEntry[] = [
     "date": "2026-12-04"
   },
   {
+    "slug": "things-to-do-in-pomene-mozambique",
+    "path": "/journal/things-to-do-in-pomene-mozambique",
+    "title": "10 Things to Do in Pomene, Mozambique: Beaches, Snorkelling, Fishing and Hidden Adventures",
+    "category": "Travel Guide",
+    "date": "2026-12-02"
+  },
+  {
     "slug": "beachfront-lodge-mozambique",
     "path": "/journal/beachfront-lodge-mozambique",
     "title": "Wake Up to the Ocean: What a Beachfront Lodge in Mozambique Really Means",
