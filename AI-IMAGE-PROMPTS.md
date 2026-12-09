@@ -474,3 +474,95 @@ waves. Pale blue sky with thin high cloud. No vehicles, no buildings, no people,
 Ordinary bright mid-morning daylight rather than golden hour, mild coastal haze, true-to-life
 muted colours, slightly uneven horizon. [+ realism spec] 16:9.
 ```
+
+## 10. Things to do in Pomene post (added 2026-12-02)
+
+**`public/images/blog/things-to-do-in-pomene-mozambique.jpg`** — cover, 16:9
+```
+Photograph taken from the top of a low grassy coastal dune at golden hour, looking down a
+long, empty white-sand beach at Pomene, Inhambane coast, Mozambique. Clear shallow turquoise
+water with a visible band of reef just offshore, a soft line of small breaking waves, two or
+three terns in flight low over the water. Tough dune grass and salt-bush scrub in the
+foreground. Warm low sun, pale gold sky with thin cloud. [+ shared style spec] No people, no
+boats, no buildings. Wide 16:9 framing.
+```
+
+**`public/images/blog/things-to-do-in-pomene-mozambique-estuary.jpg`** — square
+```
+Photograph of a still mangrove-lined estuary channel at Pomene, Mozambique, in soft early
+morning light. Mangrove roots tangled along the near bank reflected in glassy brown-green
+water, a white egret standing on an exposed root, dense green mangrove canopy curving away
+into the distance. An empty wooden kayak rests pulled up on the mud at the water's edge — no
+paddler. Warm golden light through the canopy, a little mist over the water. [+ shared style
+spec] No people, no text, no logos. Square framing.
+```
+
+**`public/images/blog/things-to-do-in-pomene-mozambique-ruins.jpg`** — square
+```
+Photograph of the overgrown ruins of an old colonial-era beachfront hotel on a Mozambican
+headland, morning light. Weathered, cracked concrete walls and empty window frames with
+trees and creeping vines growing through what were once rooms, a collapsed section of roof,
+rust stains down the walls. Turquoise sea visible through a gap in the structure. Dappled
+shade, warm natural light, a slightly overgrown and neglected feel rather than a tidy
+heritage site. [+ shared style spec] No people, no graffiti, no text, no logos. Square
+framing.
+```
+
+## 11. Mozambique beach holidays 2027 post (added 2026-12-02)
+
+> The comparison table in this post is a hand-built SVG infographic
+> (`-comparison.svg`), not generated — it carries category labels, so it follows the
+> 2026-10-05 rule. The two generated slots below are the cover and one in-body scene;
+> both use the shared coastal style spec from §1, not the realism/road variant, since
+> this post is about the beach-holiday destination, not logistics.
+
+**`public/images/blog/mozambique-beach-holidays-2027-pomene.jpg`** — cover, 16:9
+```
+Photograph taken from the waterline looking along a long, completely empty white-sand
+beach on the southern Mozambique coast at golden hour. A single traditional wooden dhow
+with a triangular sail glides across calm turquoise water some distance offshore. Low
+dune scrub fringes the top of the beach in the background, the sand catching warm
+late-afternoon light, a gentle line of small breaking waves near the camera. [+ shared
+style spec] No people, no buildings, no other boats, no text, no logos. Wide 16:9
+framing.
+```
+
+**`public/images/blog/mozambique-beach-holidays-2027-pomene-selfcatering.jpg`** — square
+```
+A simple woven beach mat laid on white sand with a soft-sided cool box, two low folding
+chairs and a canvas sunshade casting dappled shade, a flask and a couple of enamel mugs
+set beside the mat, mid-morning. Calm turquoise sea and empty beach visible just beyond,
+softly out of focus. Relaxed, unstyled, family-holiday feel — no building or lodge
+visible. [+ shared style spec] No people, no text, no logos. Square framing.
+```
+
+## 12. Mozambique fishing holiday post (added 2026-12-02)
+
+**`public/images/blog/mozambique-fishing-holiday-pomene.jpg`** — cover, 16:9
+```
+Photograph taken from slightly above and behind a small open fishing boat, looking along
+its length as it cuts a gentle wake across calm turquoise-to-deep-blue water off a remote
+Mozambican coast at early morning. Two fishing rods angled out from holders along the
+gunwale. Soft pink-gold light low on the horizon, a thin line of swell, open ocean
+stretching to a flat horizon, no land visible. [+ shared style spec] No people, no other
+boats, no text, no logos. Wide 16:9 framing.
+```
+
+**`public/images/blog/mozambique-fishing-holiday-pomene-boat.jpg`** — square
+```
+Close-up photograph of a single fishing rod and reel resting in a rod holder on the
+gunwale of a small open boat, bright mid-morning light, salt-spray droplets beaded on the
+rail, a coil of fishing line visible on the reel. Out-of-focus wake and open turquoise
+water trailing away behind. [+ shared style spec] No people, no faces, no text, no logos,
+no visible brand markings on the reel. Square framing.
+```
+
+**`public/images/blog/mozambique-fishing-holiday-pomene-tackle.jpg`** — square
+```
+Photograph of plain, unbranded fishing tackle laid out on a striped towel on white sand:
+an open tackle box with lures and hooks, a coil of fishing line, a yellow waterproof dry
+bag, and a pair of polarised sunglasses, in bright midday sun with a sliver of turquoise
+sea softly out of focus in the background. Matte surfaces throughout. [+ shared style
+spec] No people, no text, no logos, no printed labels or brand names anywhere in frame.
+Square framing.
+```

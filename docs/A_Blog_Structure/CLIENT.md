@@ -93,6 +93,25 @@ the tide, the kit you actually need.
 *Append every new one, newest first, with the date and the reason. Never delete an entry
 — supersede it and say so.*
 
+- **2026-10-28 — Say "beachfront" honestly: about 100 m up the dune.** For the
+  beachfront-lodge post the manager approved describing the lodge as on a dune ~100 m above
+  the sand, facing the open ocean, with no road in between, rather than implying
+  toes-in-the-sand. Reason: it is true, and it fits the client's "honest about difficulty"
+  voice. Also, Pomene lodges face either the ocean or the estuary; say which side Izmaan is
+  on (ocean) when comparing. Whale season stays "roughly June–November, busiest
+  July–September" (IWC); briefs that say "July–November" are corrected to that.
+- **2026-10-22 — Briefs can carry a keyword that names somewhere else.** The wild-coast
+  brief targeted "Mozambique Wild Coast", but the Wild Coast proper is South Africa's
+  Eastern Cape — and this client's mostly South African readers know it. The post kept the
+  keyword but used it descriptively ("Mozambique's wild coast") and said so in the first
+  line; the manager accepted that. Check any place-name keyword against the real geography
+  before building a post on it. The same brief also put "bucket list" in an H2, which is on
+  the banned list above, and said whales run July–November (it's June–November). Briefs
+  are a starting point, not checked copy.
+- **2026-10-22 — "Under N words" means the whole page, FAQ included.** The FAQ renders on
+  the page, so it counts. The wild-coast post came in at ~1,280 against a 1,300 cap by
+  cutting the brief's summary list and "who it's for" lists, which only repeated earlier
+  sections.
 - **2026-10-05 — Infographics are hand-built SVGs, not generated images.** The manager asked for "informational
   infographs". An image model can't be trusted to letter facts, so any visual carrying numbers is drawn as SVG in
   the brand palette, with every figure checked against the post body. They count toward the three image slots

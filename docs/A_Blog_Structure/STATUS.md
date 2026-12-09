@@ -10,13 +10,13 @@ say *how*; this says *where we are*.
 > - **Before you leave:** update statuses, record blockers, list the next actions, and
 >   commit your branch.
 
-*Last updated: 2026-10-13.*
+*Last updated: 2026-10-23.*
 
 ---
 
 ## Published posts
 
-Eleven Markdown posts in `content/blog/`:
+Twelve Markdown posts in `content/blog/`:
 
 | Slug | Notes |
 |---|---|
@@ -31,6 +31,7 @@ Eleven Markdown posts in `content/blog/`:
 | `komatipoort-border-crossing-mozambique` | From the plan — 25 Aug 2026. Merged as PR #15 |
 | `pomene-mozambique-hidden-paradise` | Manager brief — live 7 Oct 2026 (PR #17) |
 | `7-reasons-visit-pomene-mozambique-2026` | Seasonal listicle — live 13 Oct 2026 (PR #18) |
+| `mozambique-wild-coast-adventure` | Manager brief — live 22 Oct 2026 (PR #19) |
 
 There is no registry to keep in sync — the folder *is* the registry. But
 `lib/posts-registry.generated.ts` must be regenerated (it happens inside `npm run build`)
@@ -44,7 +45,9 @@ and committed whenever a post is added.
 | Family / whole-lodge stays | `blog/family-whole-lodge-stays` | Merged as PR #13 | — |
 | 7 reasons to visit Pomene 2026–27 (`7-reasons-visit-pomene-mozambique-2026`) | `blog/7-reasons-visit-pomene-mozambique-2026` | **Live 2026-10-13** via PR #18 — https://izmaanlodge.co/journal/7-reasons-visit-pomene-mozambique-2026 . Cover is an owners' lodge photo + 2 SVGs | Its "Is Pomene worth visiting?" / "What is Pomene famous for?" FAQs near-duplicate the hidden-paradise post — differentiate if both compete for the same query |
 | Pomene hidden paradise (`pomene-mozambique-hidden-paradise`) | `blog/pomene-mozambique-hidden-paradise` | **Live 2026-10-07** via PR #17 | — |
-| Beachfront lodge / wild-coast adventure / remote beach holiday | only in local commit `6f47180` on `blog/komatipoort-border-crossing-mozambique` | Drafted 2026-10-05/06 in another session; not sent | Only on the manager's word: fresh branch off `main` per post |
+| Beachfront lodge in Mozambique (`beachfront-lodge-mozambique`) | `blog/beachfront-lodge-mozambique` | **PR #21 open, not merged** (2026-10-28). ~1,210 words, 7 FAQs, cover = owners' photo `/images/lodge/720380574.jpg` + 2 SVGs (label cross-section, lodge-vs-hotel). Already on the preview site | Client review, then merge on the manager's word. Post says plainly the lodge is ~100 m up the dune from the sand (manager approved that framing) |
+| Mozambique wild coast adventure (`mozambique-wild-coast-adventure`) | `blog/mozambique-wild-coast-adventure` | **Live 2026-10-22** via PR #19 — https://izmaanlodge.co/journal/mozambique-wild-coast-adventure . ~1,280 words incl. FAQ, 2 SVG infographics (adventure menu, route strip) | **Cover is a temporary lodge photo** (`/images/lodge-real-2.jpg`, low-res 621×402) — OpenRouter was out of credit (402). Generate the sand-track cover from `AI-IMAGE-PROMPTS.md` §9 once topped up |
+| Beachfront lodge / remote beach holiday | only in local commit `6f47180` on `blog/komatipoort-border-crossing-mozambique` | Drafted 2026-10-05/06 in another session; not sent | Only on the manager's word: fresh branch off `main` per post |
 | Blog docs standardisation | *(this folder)* | Uncommitted | Commit `docs/A_Blog_Structure/` + `.claude/commands/blog.md` + the `.gitignore` change that lets the command be tracked |
 
 ## The plan

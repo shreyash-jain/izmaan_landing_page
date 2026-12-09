@@ -18,12 +18,19 @@ export const POST_REGISTRY: RegistryEntry[] = [
     "path": "/journal/remote-beach-holiday-mozambique",
     "title": "What Does a Remote Beach Holiday in Mozambique Actually Look Like?",
     "category": "Travel Guide",
-    "date": "2026-10-05"
+    "date": "2026-10-26"
   },
   {
     "slug": "pomene-mozambique-hidden-paradise",
     "path": "/journal/pomene-mozambique-hidden-paradise",
     "title": "The Secret Side of Mozambique: Why Pomene Feels Like a Hidden Paradise",
+    "category": "Travel Guide",
+    "date": "2026-10-05"
+  },
+  {
+    "slug": "mozambique-wild-coast-adventure",
+    "path": "/journal/mozambique-wild-coast-adventure",
+    "title": "Mozambique's Wild Coast: An Adventure Guide to Pomene",
     "category": "Travel Guide",
     "date": "2026-10-05"
   },
