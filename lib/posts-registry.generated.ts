@@ -14,6 +14,13 @@ export type RegistryEntry = {
 
 export const POST_REGISTRY: RegistryEntry[] = [
   {
+    "slug": "pomene-beach-bar-mozambique",
+    "path": "/journal/pomene-beach-bar-mozambique",
+    "title": "Pomene Beach Bar: Turtle Pub at Izmaan Lodge, Mozambique",
+    "category": "Travel Guide",
+    "date": "2026-12-04"
+  },
+  {
     "slug": "things-to-do-in-pomene-mozambique",
     "path": "/journal/things-to-do-in-pomene-mozambique",
     "title": "10 Things to Do in Pomene, Mozambique: Beaches, Snorkelling, Fishing and Hidden Adventures",
