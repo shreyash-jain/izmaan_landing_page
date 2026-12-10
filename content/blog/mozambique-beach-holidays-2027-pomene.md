@@ -15,6 +15,7 @@ keywords:
   - "Mozambique beachfront accommodation"
   - "family beach holidays Mozambique"
   - "where to stay in Pomene"
+  - "Pomene accommodation"
 faq:
   - q: "Is Mozambique good for beach holidays in 2027?"
     a: "Yes. The Inhambane coastal corridor — Inhambane, Tofo, Vilanculo, Bazaruto and Pomene — has been operating normally since around the middle of 2026, after flooding over the previous rainy season. Some secondary roads and sections of the EN1 are still being repaired, so re-check your specific route close to your travel dates rather than relying on anything written here."
