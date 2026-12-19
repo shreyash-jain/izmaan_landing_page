@@ -451,7 +451,76 @@ Ordinary bright mid-morning daylight rather than golden hour, mild coastal haze,
 muted colours, slightly uneven horizon. [+ realism spec] 16:9.
 ```
 
-## 11. Mozambique beach holidays 2027 post (added 2026-12-02)
+## 10. Pomene beach bar post (added 2026-12-02, superseded 2026-12-04)
+
+> **Superseded.** The post originally argued Pomene has no bar at all, so these three
+> prompts were deliberately scenery-only (no bar counter, no structure). The manager then
+> confirmed Izmaan Lodge has a real on-site bar, the Turtle Pub, and supplied three actual
+> photos of it (`public/images/lodge/turtle-pub-bar.jpg`, `-beach-access.jpg`, `-deck.jpg`
+> — real property photos, never regenerate these). The post now uses those instead of the
+> three AI images below, which have been deleted from `public/images/blog/`. Left here only
+> as a record of the earlier framing.
+
+**`public/images/blog/pomene-beach-bar-mozambique.jpg`** — cover, 16:9
+```
+Wide photograph taken from low on a sand dune on the southern Mozambique coast at sunset,
+looking along an empty white-sand beach toward the Indian Ocean. A simple woven cooler
+bag and two glasses with ice sit on a woven mat in the foreground, no table, no structure,
+no furniture. Warm coral and gold sky reflected on wet sand at the tideline, soft dune
+grass silhouettes at the frame edges. No people, no buildings, no bar, no umbrellas, no
+text, no logos. [+ shared style spec] 16:9.
+```
+
+**`public/images/blog/pomene-beach-bar-mozambique-sunset.jpg`** — square
+```
+Close, low-angle photograph of two glasses of a cold drink with ice and a slice of lime,
+set directly on pale dune sand at golden hour, soft out-of-focus turquoise sea and empty
+beach behind. No table, no bar counter, no hands, no people, no logos, no text on the
+glasses. [+ shared style spec] Square framing.
+```
+
+**`public/images/blog/pomene-beach-bar-mozambique-coolerbox.jpg`** — square
+```
+Photograph of an open insulated cooler box packed with ice and drink bottles (no visible
+brand labels or text), sitting in the back of a 4x4 loaded for a coastal trip, soft dune
+and turquoise sea visible out of focus in the background, bright midday light. No people,
+no faces, no number plates, no logos. [+ shared style spec] Square framing.
+```
+
+## 11. Things to do in Pomene post (added 2026-12-02)
+
+**`public/images/blog/things-to-do-in-pomene-mozambique.jpg`** — cover, 16:9
+```
+Photograph taken from the top of a low grassy coastal dune at golden hour, looking down a
+long, empty white-sand beach at Pomene, Inhambane coast, Mozambique. Clear shallow turquoise
+water with a visible band of reef just offshore, a soft line of small breaking waves, two or
+three terns in flight low over the water. Tough dune grass and salt-bush scrub in the
+foreground. Warm low sun, pale gold sky with thin cloud. [+ shared style spec] No people, no
+boats, no buildings. Wide 16:9 framing.
+```
+
+**`public/images/blog/things-to-do-in-pomene-mozambique-estuary.jpg`** — square
+```
+Photograph of a still mangrove-lined estuary channel at Pomene, Mozambique, in soft early
+morning light. Mangrove roots tangled along the near bank reflected in glassy brown-green
+water, a white egret standing on an exposed root, dense green mangrove canopy curving away
+into the distance. An empty wooden kayak rests pulled up on the mud at the water's edge — no
+paddler. Warm golden light through the canopy, a little mist over the water. [+ shared style
+spec] No people, no text, no logos. Square framing.
+```
+
+**`public/images/blog/things-to-do-in-pomene-mozambique-ruins.jpg`** — square
+```
+Photograph of the overgrown ruins of an old colonial-era beachfront hotel on a Mozambican
+headland, morning light. Weathered, cracked concrete walls and empty window frames with
+trees and creeping vines growing through what were once rooms, a collapsed section of roof,
+rust stains down the walls. Turquoise sea visible through a gap in the structure. Dappled
+shade, warm natural light, a slightly overgrown and neglected feel rather than a tidy
+heritage site. [+ shared style spec] No people, no graffiti, no text, no logos. Square
+framing.
+```
+
+## 12. Mozambique beach holidays 2027 post (added 2026-12-02)
 
 > The comparison table in this post is a hand-built SVG infographic
 > (`-comparison.svg`), not generated — it carries category labels, so it follows the
