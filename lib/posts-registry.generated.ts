@@ -35,6 +35,13 @@ export const POST_REGISTRY: RegistryEntry[] = [
     "date": "2026-12-02"
   },
   {
+    "slug": "izmaan-lodge-pomene",
+    "path": "/journal/izmaan-lodge-pomene",
+    "title": "From Beach Days to Sunset Drinks: A Day at Izmaan Lodge, Pomene",
+    "category": "Travel Guide",
+    "date": "2026-12-02"
+  },
+  {
     "slug": "beachfront-lodge-mozambique",
     "path": "/journal/beachfront-lodge-mozambique",
     "title": "Wake Up to the Ocean: What a Beachfront Lodge in Mozambique Really Means",
