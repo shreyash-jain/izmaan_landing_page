@@ -10,7 +10,7 @@ say *how*; this says *where we are*.
 > - **Before you leave:** update statuses, record blockers, list the next actions, and
 >   commit your branch.
 
-*Last updated: 2026-12-04.*
+*Last updated: 2026-12-21 (added the `izmaan-lodge-pomene` post below; otherwise still behind — see the note below).*
 
 > Note (2026-12-04): this file is behind the repo's actual history — several posts and
 > PRs merged into `main` since 25 Aug aren't reflected in the tables below (a separate
@@ -35,7 +35,8 @@ Nine Markdown posts in `content/blog/`:
 | `turtle-nesting-season-pomene` | From the plan — 17 Aug 2026 |
 | `family-holiday-mozambique-pomene` | From the plan — 17 Aug 2026 |
 | `komatipoort-border-crossing-mozambique` | From the plan — 25 Aug 2026. **In review, PR #14** |
-| `pomene-beach-bar-mozambique` | Manager brief, 2 Dec 2026. Reframed on a factual check (lodge/Pomene had no confirmed bar at draft time); updated 4 Dec once the manager confirmed Izmaan Lodge's new on-site bar, the **Turtle Pub** (10 m from the sand, open to non-residents too), and supplied 3 real photos of it (now in `public/images/lodge/`, replacing the AI-generated set). **PR #22 open, not merged, on `preview`** |
+| `pomene-beach-bar-mozambique` | Manager brief, 2 Dec 2026. Reframed on a factual check (lodge/Pomene had no confirmed bar at draft time); updated 4 Dec once the manager confirmed Izmaan Lodge's new on-site bar, the **Turtle Pub** (10 m from the sand, open to non-residents too), and supplied 3 real photos of it (now in `public/images/lodge/`, replacing the AI-generated set). Merged as PR #22 |
+| `izmaan-lodge-pomene` | A day-at-the-lodge post built around "Izmaan Lodge" as the primary keyword, aimed at WhatsApp enquiries. Uses only the owners' real photos, no generated images. **Live 2026-12-21** via PR #25 — https://izmaanlodge.co/journal/izmaan-lodge-pomene . First draft said Izmaan had no bar (written before the Turtle Pub was confirmed); corrected same day in PR #26, along with a caption that mislabelled the Palm Shade Unit's bedroom photo as the Sea Breeze Unit. |
 
 There is no registry to keep in sync — the folder *is* the registry. But
 `lib/posts-registry.generated.ts` must be regenerated (it happens inside `npm run build`)
@@ -83,8 +84,9 @@ Two things to know for future safety checks, because both cost time on 25 Aug:
 - **Older posts and the live site still say Pomene/Izmaan has no bar.** `remote-beach-holiday-mozambique.md`
   and `pomene-mozambique-hidden-paradise.md` both state there are no bars, and `izmaanlodge.co`
   doesn't list one. The manager has since confirmed a real on-site bar, the **Turtle Pub**
-  (see `CLIENT.md`, 2026-12-04). Those two posts and the site copy need a correction pass —
-  not done in this PR, which only covers the new `pomene-beach-bar-mozambique` post.
+  (see `CLIENT.md`, 2026-12-04). Those two posts and the site copy still need a correction
+  pass. (`izmaan-lodge-pomene` made the same "no bar" claim and was fixed on 2026-12-21,
+  same day it went live — see its row above.)
 - **Brand name is split three ways** — Izmaan / Iz-Ma-An / "Izmaan Madelaine" on Google.
   Needs standardising with the client.
 - **No transfer partner exists** for the Vilankulo/Inhambane → Pomene route. Two leads

@@ -93,6 +93,7 @@ the tide, the kit you actually need.
 *Append every new one, newest first, with the date and the reason. Never delete an entry
 — supersede it and say so.*
 
+- **2026-12-21 — Re-check this section's newest entries before claiming something doesn't exist.** The `izmaan-lodge-pomene` post said "there's no bar at Izmaan" — true when drafted from an older read of this file, wrong by the time it was written, since the Turtle Pub entry below had already been added. Facts here can go stale mid-session on a long-running branch; re-read this file right before writing any sentence that rules something out ("no bar", "no transfer operator", "no shop"), not just once at the start of the session.
 - **2026-12-04 — Izmaan Lodge now has an on-site bar: the Turtle Pub.** Confirmed by the
   manager while drafting a "Pomene beach bar" post, who also supplied three real photos
   of it (now `public/images/lodge/turtle-pub-bar.jpg`, `-beach-access.jpg`, `-deck.jpg` —
@@ -140,4 +141,4 @@ the tide, the kit you actually need.
   Pomene-specific long-tail logistics (border crossing, supply runs, 4×4 vocabulary from
   the 4x4community.co.za forums) and comparison posts (Pomene vs Barra / Tofo).
 
-*Last reviewed: 2026-12-04.*
+*Last reviewed: 2026-12-21.*
