@@ -27,7 +27,7 @@ faq:
   - q: "What activities can you enjoy near Izmaan Lodge?"
     a: "Snorkelling and diving on the reef just offshore, fishing from the beach or by boat, and kayaking the mangrove estuary behind the dune. In season there are humpback whales, roughly June to November, and nesting turtles from October to March, plus the ruins of the old Hotel de Pomene and nearby blowholes to walk out to."
   - q: "Can you enjoy sunset drinks at Izmaan Lodge?"
-    a: "Yes, on the deck. The lodge faces east over the ocean, so sunrise comes straight off the water; in the evening, the bay turns colour behind the lodge, and drinks on the deck as the light goes is the usual way to end the day."
+    a: "Yes, at the Turtle Pub, the lodge's small beach bar about 10 m from the sand. It's open to Izmaan Lodge guests and to anyone else staying in Pomene, and the drinks list moves with whatever's come in on the last supply run rather than a fixed menu."
 ---
 
 Coffee goes out onto the balcony before anyone's properly dressed, because the rail on the Sea Breeze Unit looks straight out over the Indian Ocean and nobody wants to miss the first light on the water. That's the rhythm at **Izmaan Lodge**, Pomene: a morning swim, a slow self-catered lunch, an afternoon doing as much or as little as you like, and drinks on the deck while the bay changes colour. Here's what a stay actually looks like, room by room and hour by hour.
@@ -42,7 +42,7 @@ The lodge faces east, so sunrise comes straight off the ocean, and most guests a
 
 ## The rooms: Sea Breeze Unit and Palm Shade Unit
 
-![A bed under a white mosquito-net canopy in the Sea Breeze Unit's en-suite bedroom at Izmaan Lodge, Pomene, with wood-panelled walls](/images/lodge/720380286.jpg)
+![A bed under a white mosquito-net canopy in the Palm Shade Unit's en-suite bedroom at Izmaan Lodge, Pomene, with wood-panelled walls](/images/lodge/720380286.jpg)
 
 Izmaan has two units and four en-suite bedrooms between them. The **Sea Breeze Unit** has twin wooden-framed beds under white mosquito nets, its own bathroom, and the balcony with the blue rail that looks straight out to sea. The **Palm Shade Unit** sits a few barefoot steps further into the dune — wood-panelled, its own en-suite, with more privacy and less direct sea noise, if that's what you'd rather have. Each unit sleeps four. Take one as a couple or a small family, or book both and have the whole lodge — up to eight guests — to yourselves; our [family and group guide](/journal/family-holiday-mozambique-pomene) covers booking the whole place.
 
@@ -56,9 +56,9 @@ Self-catering is how Izmaan runs by default: a full kitchen and a thatched dinin
 
 Paddle the mangrove estuary behind the dune on a rising tide, when the water runs clear — ANAC's own reserve records list flamingos and pelicans along the banks. Walk out to the ruins of the old Hotel de Pomene, a 1963 colonial hotel on the point, and the blowholes nearby when there's a swell running. Or don't. Plenty of guests spend the whole afternoon on the deck and call that the plan.
 
-## Evenings: drinks on the deck
+## Evenings: the Turtle Pub
 
-There's no bar at Izmaan, and nothing to dress for. What there is: the deck, a sundowner, and the bay turning gold as the light goes. Because the lodge faces the ocean, the dramatic colour at that hour is usually behind you rather than out to sea — worth knowing if you had your heart set on watching the sun drop into the water. What you do get is the surf taking over once it's dark, and a sky with next to no artificial light competing with it.
+Nothing to dress for, but there is somewhere to go: the Turtle Pub, the lodge's small beach bar about 10 m from the sand — much closer to the water than the rooms themselves, which stay up on the dune. It's open to Izmaan Lodge guests and to anyone else staying in Pomene, not just lodge residents, and the drinks list moves with whatever came in on the last supply run rather than a fixed menu — ask when you book if you've got a favourite. Because the lodge faces the ocean, the dramatic colour at that hour is usually behind you rather than out to sea — worth knowing if you had your heart set on watching the sun drop into the water. What you do get is the surf taking over once it's dark, and a sky with next to no artificial light competing with it. More on it in our [Pomene beach bar guide](/journal/pomene-beach-bar-mozambique).
 
 ## Who a stay at Izmaan suits
 
