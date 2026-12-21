@@ -28,6 +28,13 @@ export const POST_REGISTRY: RegistryEntry[] = [
     "date": "2026-12-02"
   },
   {
+    "slug": "mozambique-fishing-holiday-pomene",
+    "path": "/journal/mozambique-fishing-holiday-pomene",
+    "title": "Planning a Mozambique Fishing Holiday? Discover Pomene's Hidden Fishing Paradise",
+    "category": "Travel Guide",
+    "date": "2026-12-02"
+  },
+  {
     "slug": "mozambique-beach-holidays-2027-pomene",
     "path": "/journal/mozambique-beach-holidays-2027-pomene",
     "title": "Mozambique Beach Holidays 2027: Why Pomene Beats the Busier Coast",
